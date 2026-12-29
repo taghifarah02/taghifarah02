@@ -216,11 +216,6 @@ Lycée Kadi Ayad, Tétouan
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=taghifarah02&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taghifarah02&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=taghifarah02&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
